@@ -1,0 +1,30 @@
+R	AroundLosSantosFreeways.lua
+R	BreweryLap.lua
+R	CassidyCreek.lua
+R	Docks.lua
+R	GasStationCrazy8.lua
+R	GriffithObservatory.lua
+R	GriffithObservatoryLawn.lua
+R	LegionSquare.lua
+R	MarinaDelReyApartment.lua
+R	OilFields.lua
+R	RedParkingGarage.lua
+R	VinewoodSignMountHean.lua
+L	DriftSpots
+L	Race
+F	brewerylap
+F	gasstationcrazy8
+F	marinadelreyapartment
+F	vinewoodsignmounthean
+C	aroundlossantosfreeways	Race
+C	brewerylap	DriftSpots
+C	cassidycreek	Race
+C	docks	DriftSpots
+C	gasstationcrazy8	DriftSpots
+C	griffithobservatory	DriftSpots
+C	griffithobservatorylawn	DriftSpots
+C	legionsquare	DriftSpots
+C	marinadelreyapartment	DriftSpots
+C	oilfields	DriftSpots
+C	redparkinggarage	DriftSpots
+C	vinewoodsignmounthean	DriftSpots
