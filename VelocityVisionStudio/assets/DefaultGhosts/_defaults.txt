@@ -1,0 +1,30 @@
+R	AroundLosSantosFreeways.dat
+R	BreweryLap.dat
+R	CassidyCreek.dat
+R	Docks.dat
+R	GasStationCrazy8.dat
+R	GriffithObservatory.dat
+R	GriffithObservatoryLawn.dat
+R	LegionSquare.dat
+R	MarinaDelReyApartment.dat
+R	OilFields.dat
+R	RedParkingGarage.dat
+R	VinewoodSignMountHean.dat
+L	DriftSpots
+L	Race
+F	brewerylap
+F	gasstationcrazy8
+F	marinadelreyapartment
+F	vinewoodsignmounthean
+C	aroundlossantosfreeways	Race
+C	brewerylap	DriftSpots
+C	cassidycreek	Race
+C	docks	DriftSpots
+C	gasstationcrazy8	DriftSpots
+C	griffithobservatory	DriftSpots
+C	griffithobservatorylawn	DriftSpots
+C	legionsquare	DriftSpots
+C	marinadelreyapartment	DriftSpots
+C	oilfields	DriftSpots
+C	redparkinggarage	DriftSpots
+C	vinewoodsignmounthean	DriftSpots
